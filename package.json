@@ -29,7 +29,7 @@
     "babel-plugin-transform-object-rest-spread": "^6.26.0",
     "babel-plugin-transform-react-jsx": "^6.24.1",
     "babel-preset-env": "^1.6.1",
-    "grunt": "0.x.x",
+    "grunt": "1.x.x",
     "grunt-babel": "^7.0.0",
     "grunt-contrib-clean": "0.5.x",
     "grunt-contrib-concat": "^1.0.1",
